@@ -2,5 +2,7 @@
   "code": "tds-d9da2a46ea",
   "orders": 14,
   "revenue": 1876,
-  "top_item": "lassi"
+  "top_item": "lassi",
+  "version": 2,
+  "currency": "INR"
 }
